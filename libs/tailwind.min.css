@@ -1,0 +1,9 @@
+
+/*! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com */
+html{line-height:1.5;font-family:ui-sans-serif,system-ui,sans-serif;}
+h1,h2,h3,h4,h5,h6{font-weight:600;}
+.bg-blue-500{background-color:#3b82f6;}
+.text-white{color:#fff;}
+.p-4{padding:1rem;}
+.rounded{border-radius:0.25rem;}
+/* ...more tailwind utility classes... */

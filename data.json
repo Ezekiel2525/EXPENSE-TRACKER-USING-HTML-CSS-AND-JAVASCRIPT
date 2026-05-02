@@ -1,0 +1,9 @@
+{
+    "initialData" : [
+        {"name" : "Bread", "amount" : 10, "category" : "Food", "date" : "2000-01-01"},
+        {"name" : "Trip to Dubai", "amount" : 20, "category" : "Travels", "date" : "2000-01-01"},
+        {"name" : "Football Match", "amount" : 10, "category" : "Entertainment", "date" : "2000-01-01"},
+        {"name" : "Rent", "amount" : 20, "category" : "Utilities", "date" : "2000-01-01"},
+        {"name" : "Shirt", "amount" : 10, "category" : "Accessories", "date" : "2000-01-01"}
+    ]
+}

@@ -1,0 +1,42 @@
+
+// function updateChart() {
+  // This is the beginning of our new, robust function.
+  // It doesn't take any arguments because it will get all the data it needs
+  // from the global `expenseDatabase` variable.
+  
+//   const newTotals = {}; 
+  // We create a new, empty object to hold the new totals for each category.
+  // Think of this as a temporary scratchpad.
+
+//   const categories = [...new Set(expenseDatabase.map(expense => expense.category))];
+  // This line might look confusing, but it's very powerful. It does two things:
+  // 1. `expenseDatabase.map(expense => expense.category)`: It goes through every single
+  //    expense in your database and creates a new array of just the category names.
+  // 2. `new Set(...)`: This takes that array of categories and removes all the duplicates. 
+  //    So if you have "Food," "Food," "Travel," you'll end up with a Set containing only "Food" and "Travel."
+  // 3. `[... ]`: This converts the Set back into a clean array.
+  //    The final result is an array with a list of all your unique categories.
+  
+//   categories.forEach(category => newTotals[category] = 0);
+  // This line takes the unique categories we just found and adds them as keys to our `newTotals` object,
+  // initializing each category's total to 0. It's like writing all the category names
+  // on our scratchpad and giving them a starting value of zero.
+  
+//   expenseDatabase.forEach(expense => {
+//     newTotals[expense.category] += expense.amount;
+//   });
+  // This is the core of the function. It loops through your entire `expenseDatabase`
+  // and for each expense, it finds the correct category in the `newTotals` scratchpad
+  // and adds the expense's amount to it. This gives us the correct total for every category.
+  
+//   myChart.data.labels = categories;
+  // Here, we update the chart's x-axis labels with our new list of categories.
+  
+//   myChart.data.datasets[0].data = categories.map(category => newTotals[category]);
+  // This line updates the chart's bars with the new totals. It goes through our
+  // `categories` array and gets the corresponding total from our `newTotals` object.
+  
+//   myChart.update();
+  // This is the final and most important step. It tells the Chart.js library
+  // to redraw the chart on the screen with all the new data we just provided.
+// }
